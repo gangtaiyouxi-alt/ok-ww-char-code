@@ -2,8 +2,8 @@
   "repository": "GodRaymond233/ok-ww-char-code",
   "pageUrl": "https://s2a.godraymond.com/workshop",
   "jsonUrl": "https://s2a.godraymond.com/workshop/teams.json",
-  "totalTeams": 54,
-  "totalCodes": 85,
+  "totalTeams": 56,
+  "totalCodes": 90,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -20,7 +20,7 @@
           "filename": "2弗维速刷boss_琉璃_1.0.0.zip",
           "downloadUrl": "https://s2a.godraymond.com/workshop/codes/2%E5%BC%97%E7%BB%B4%E9%80%9F%E5%88%B7boss_%E7%90%89%E7%92%83_1.0.0.zip",
           "rawUrl": "https://s2a.godraymond.com/workshop/codes/2%E5%BC%97%E7%BB%B4%E9%80%9F%E5%88%B7boss_%E7%90%89%E7%92%83_1.0.0.zip",
-          "sha256": "b075006c6c323c281b77c29e155328c4ce723bf628153ee5b34f06c83974ae09",
+          "sha256": "56eaea58a2077a352a373ee5fa1c50a72162b2c113d75d1a448db64da9ee7b08",
           "name": "2弗维速刷boss",
           "description": "1.刚需2弗2维5奇幻，维带无归，白芷带乌龟\n2.无大招不需共鸣效率\n3.谁进场都可以\n4.开启自动切换治疗位，大招不开\n5.弗需提前攒好重击再开始\n6.轴为维打满协奏切弗aaqz，重击直接打死的话一般115左右每小时",
           "author": "琉璃",
@@ -31,10 +31,10 @@
             "Phrolova",
             "Verina"
           ],
-          "size": 4124,
-          "sizeFormatted": "4.03 KB",
-          "timestamp": 1791477164,
-          "modifiedAt": "2026-10-08T16:32:44.000Z"
+          "size": 4121,
+          "sizeFormatted": "4.02 KB",
+          "timestamp": 1795763136,
+          "modifiedAt": "2026-11-27T07:05:36.000Z"
         },
         {
           "filename": "速刷4C_奉眠_1.0.1.zip",
@@ -291,7 +291,7 @@
         "Lynae",
         "Mornye"
       ],
-      "totalCodes": 4,
+      "totalCodes": 5,
       "jsonUrl": "https://s2a.godraymond.com/workshop/teams/Aemeath_Lynae_Mornye.json",
       "codes": [
         {
@@ -353,6 +353,26 @@
           "sizeFormatted": "114.94 KB",
           "timestamp": 1791762694,
           "modifiedAt": "2026-10-11T23:51:34.000Z"
+        },
+        {
+          "filename": "Aemeath_Lynae_Mornye_楽山_3.2.0.zip",
+          "downloadUrl": "https://s2a.godraymond.com/workshop/codes/Aemeath_Lynae_Mornye_%E6%A5%BD%E5%B1%B1_3.2.0.zip",
+          "rawUrl": "https://s2a.godraymond.com/workshop/codes/Aemeath_Lynae_Mornye_%E6%A5%BD%E5%B1%B1_3.2.0.zip",
+          "sha256": "7e7a710169676cec23f0b98dba121a81e4113aed08e87a993ad1b0dfaac6f6de",
+          "name": "Aemeath_Lynae_Mornye",
+          "description": "爱琳莫进阶轮椅轴优化版\n样本：61爱00琳11莫\n共效：爱弥斯125 琳奈140 莫宁260\n位置：一号位爱弥斯/莫宁 二号位琳奈 三号位莫宁/爱弥斯\n定位：【矩阵/深塔/莫宁起手时可以打海墟上半】\n实机已跑通，在原有作者的基础上进行了识别和操作上的优化，复现难度低，矩阵深塔最好小爱起手，海墟上半莫宁起手应该也是可以打的。实测一圈约48~52秒。\nv3.1.0：修复了莫宁可能R的CD未好，导致流程错误的问题\nv3.2.0：莫宁R没好不再原地等，直接空中A，途中R好了再插进去放\n提醒：画面16:9、默认键位、HUD不缩放",
+          "author": "楽山",
+          "version": "3.2.0",
+          "team": "Aemeath, Lynae, Mornye",
+          "members": [
+            "Aemeath",
+            "Lynae",
+            "Mornye"
+          ],
+          "size": 11366,
+          "sizeFormatted": "11.1 KB",
+          "timestamp": 1795765942,
+          "modifiedAt": "2026-11-27T07:52:22.000Z"
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_3.1.0.zip",
@@ -1024,6 +1044,39 @@
       ]
     },
     {
+      "team": "Changli, Hiyuki, Jinhsi",
+      "slug": "Changli_Hiyuki_Jinhsi",
+      "members": [
+        "Changli",
+        "Hiyuki",
+        "Jinhsi"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://s2a.godraymond.com/workshop/teams/Changli_Hiyuki_Jinhsi.json",
+      "codes": [
+        {
+          "filename": "Changli_Hiyuki_Jinhsi_楽山_1.3.2.zip",
+          "downloadUrl": "https://s2a.godraymond.com/workshop/codes/Changli_Hiyuki_Jinhsi_%E6%A5%BD%E5%B1%B1_1.3.2.zip",
+          "rawUrl": "https://s2a.godraymond.com/workshop/codes/Changli_Hiyuki_Jinhsi_%E6%A5%BD%E5%B1%B1_1.3.2.zip",
+          "sha256": "f5d6959255115599068ea703876ad09418e920ffd2e2862fec3c44e267c52fb4",
+          "name": "Changli, Hiyuki, Jinhsi",
+          "description": "龙凤雪·今汐长离绯雪（视频：ImmortalRover「龙凤雪慢放招式配文字轴」+ 正常速度版「三个主c开始合轴」及其完整文字轴）\n持宏：长离。开局（或按 F 重开）先跑启动 40 格，之后按文字轴打 循环1 → 循环2 → 循环3（每段以绯雪归刃收尾，打完没脱战再从循环1 转），脱战才停\n编队建议 1今汐 2长离 3绯雪（宏按角色找人，不强制）\n处决：轴上有 F 提示才按；不想让宏按就把 Changli.py 里 USE_AUTO_F_BREAK 改成 False",
+          "author": "楽山",
+          "version": "1.3.2",
+          "team": "Changli, Hiyuki, Jinhsi",
+          "members": [
+            "Changli",
+            "Hiyuki",
+            "Jinhsi"
+          ],
+          "size": 72674,
+          "sizeFormatted": "70.97 KB",
+          "timestamp": 1795765961,
+          "modifiedAt": "2026-11-27T07:52:41.000Z"
+        }
+      ]
+    },
+    {
       "team": "Changli, Jinhsi, Verina",
       "slug": "Changli_Jinhsi_Verina",
       "members": [
@@ -1190,7 +1243,7 @@
           "filename": "Chixia_Phrolova_Verina_琉璃_1.0.1.zip",
           "downloadUrl": "https://s2a.godraymond.com/workshop/codes/Chixia_Phrolova_Verina_%E7%90%89%E7%92%83_1.0.1.zip",
           "rawUrl": "https://s2a.godraymond.com/workshop/codes/Chixia_Phrolova_Verina_%E7%90%89%E7%92%83_1.0.1.zip",
-          "sha256": "c5f8a2120468967ad798baaa5a94207973a0cb9f23c6e873fa8b294ca60f1198",
+          "sha256": "158242dd0dade8a8060e56bfa69496da15827be5345a1ffb2691ffe689d6a9dd",
           "name": "Chixia_Phrolova_Verina",
           "description": "弗维刷4c，内置 不同连招模板！！！\n可在角色代码处改弗和维的，适配0-6弗和0-6维\n不过0弗的话，除非你没其他高链角色和角色池少的话，不然应该是没其他配队快的，不过也可以试试\n更改连招可自行尝试不同连招，弗维各3套，不同boss不同连招会有不同速度\n1.全适配共鸣链\n2.无共鸣效率需求\n3.谁进场都可以，弗最好先存6个音符，不存也可以就是第一次打boss会慢\n4.开启自动切换治疗位，关闭开启大招\n5.维4c带无归最好，炽霞无需练度带个乌龟即可，伤害够或者懒也可不换\n6.速刷4c队\n7.部分boss没有自动重开，例如梦魇光鸟，我2弗在100掉率次数没用的情况下可达到170+每小时，自行尝试，梦魇光鸟还是不太合适毕竟85级而且血少，不过懒的测更多了",
           "author": "琉璃",
@@ -1201,10 +1254,10 @@
             "Phrolova",
             "Verina"
           ],
-          "size": 4509,
-          "sizeFormatted": "4.4 KB",
-          "timestamp": 1792320479,
-          "modifiedAt": "2026-10-18T10:47:59.000Z"
+          "size": 4408,
+          "sizeFormatted": "4.3 KB",
+          "timestamp": 1795763136,
+          "modifiedAt": "2026-11-27T07:05:36.000Z"
         }
       ]
     },
@@ -1223,7 +1276,7 @@
           "filename": "Denia_Mornye_Qingxiao_Kexeyna_1.0.2.zip",
           "downloadUrl": "https://s2a.godraymond.com/workshop/codes/Denia_Mornye_Qingxiao_Kexeyna_1.0.2.zip",
           "rawUrl": "https://s2a.godraymond.com/workshop/codes/Denia_Mornye_Qingxiao_Kexeyna_1.0.2.zip",
-          "sha256": "79cded47855d2bc59f49b70770435c6ec3851a6391ecc3b4f52cf177087b9b77",
+          "sha256": "bc7b000473948902e575f2c04bf5ae395c12f26fa7f4675a5177877d035224ec",
           "name": "Denia_Mornye_Qingxiao",
           "description": "清达莫轮切轴优化\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n基于官方代码优化，释放声骸及其一些小改动 \n清宵：143.2% 0+专武 \n达妮娅：120.4% 0+漪澜浮录 \n莫宁：274.2% 0+异响空灵\n仅在这两种环境测试过，其余环境没试过，充能大于以下即可，更低值未测试过\n莫宁：0+0《异响空灵》，共鸣效率 260.8% \n达妮娅：0+0《漪澜浮录》，共鸣效率 120.4% \n清宵：0+1，共鸣效率 106.8%",
           "author": "Kexeyna",
@@ -1234,10 +1287,10 @@
             "Mornye",
             "Qingxiao"
           ],
-          "size": 3482,
-          "sizeFormatted": "3.4 KB",
-          "timestamp": 1789630460,
-          "modifiedAt": "2026-09-17T07:34:20.000Z"
+          "size": 3491,
+          "sizeFormatted": "3.41 KB",
+          "timestamp": 1795763136,
+          "modifiedAt": "2026-11-27T07:05:36.000Z"
         },
         {
           "filename": "Denia_Mornye_Qingxiao_伊织x_1.0.0.zip",
@@ -1375,7 +1428,7 @@
         "Lucilla",
         "Suisui"
       ],
-      "totalCodes": 5,
+      "totalCodes": 6,
       "jsonUrl": "https://s2a.godraymond.com/workshop/teams/Hiyuki_Lucilla_Suisui.json",
       "codes": [
         {
@@ -1477,6 +1530,26 @@
           "sizeFormatted": "21.11 KB",
           "timestamp": 1787153724,
           "modifiedAt": "2026-08-19T15:35:24.000Z"
+        },
+        {
+          "filename": "绯洛穗_0链绯雪_长按封顶优化_笑嘻Biss_1.0.4.zip",
+          "downloadUrl": "https://s2a.godraymond.com/workshop/codes/%E7%BB%AF%E6%B4%9B%E7%A9%97_0%E9%93%BE%E7%BB%AF%E9%9B%AA_%E9%95%BF%E6%8C%89%E5%B0%81%E9%A1%B6%E4%BC%98%E5%8C%96_%E7%AC%91%E5%98%BBBiss_1.0.4.zip",
+          "rawUrl": "https://s2a.godraymond.com/workshop/codes/%E7%BB%AF%E6%B4%9B%E7%A9%97_0%E9%93%BE%E7%BB%AF%E9%9B%AA_%E9%95%BF%E6%8C%89%E5%B0%81%E9%A1%B6%E4%BC%98%E5%8C%96_%E7%AC%91%E5%98%BBBiss_1.0.4.zip",
+          "sha256": "54a8ff61bd40258cb9f2916c257b3f1a72dea2d158af3808f6ceb33682319d99",
+          "name": "绯洛穗 0链绯雪 长按封顶优化",
+          "description": "【说明】\n1. 基于 1.0.3 继续修「R1 前重击后多打普攻」：回退 v2/v3 的检测改动（判断前抓帧、盯回路图标、pre_lib_heavy_done），改成减少单次长按时间。\n2. 做法：hold_attack_until_lib 单次按住封顶 HEAVY_HOLD_MAX=2.8 秒 → 松手 → 只轮询 R、不按任何键（wait_lib_quiet，上限 2.5 秒）→ 等不到 R 再按下一轮。\n3. 松手落在重击起手后、重击结束前约 1.8 秒，重击后摇结束时手上没有攻击输入，不会接普攻；R 亮起再按 R1。\n4. 参数敏感：重击后仍多 A 就把 HEAVY_HOLD_MAX 调到 2.6/2.4；R1 变慢或重击打不出就调到 3.0 以上。空手入场（无心念）会多按 1–2 轮，属预期。\n5. 保留 0 链 4 刀路线（启动轴 + 循环轴）；Lucilla.py / Suisui.py 未改。",
+          "author": "笑嘻Biss",
+          "version": "1.0.4",
+          "team": "Hiyuki, Lucilla, Suisui",
+          "members": [
+            "Hiyuki",
+            "Lucilla",
+            "Suisui"
+          ],
+          "size": 38885,
+          "sizeFormatted": "37.97 KB",
+          "timestamp": 1795765947,
+          "modifiedAt": "2026-11-27T07:52:27.000Z"
         }
       ]
     },
@@ -1640,28 +1713,28 @@
         "Lily",
         "Suoming"
       ],
-      "totalCodes": 3,
+      "totalCodes": 4,
       "jsonUrl": "https://s2a.godraymond.com/workshop/teams/Hsin_Lily_Suoming.json",
       "codes": [
         {
-          "filename": "Hsin_Lily_Suoming_楽山_1.0.1.zip",
-          "downloadUrl": "https://s2a.godraymond.com/workshop/codes/Hsin_Lily_Suoming_%E6%A5%BD%E5%B1%B1_1.0.1.zip",
-          "rawUrl": "https://s2a.godraymond.com/workshop/codes/Hsin_Lily_Suoming_%E6%A5%BD%E5%B1%B1_1.0.1.zip",
-          "sha256": "b8c0156e76d1017060873aeb186fd38c1c7db2a4667b17d691f29e2499b1fffb",
+          "filename": "Hsin_Lily_Suoming_楽山_1.0.3.zip",
+          "downloadUrl": "https://s2a.godraymond.com/workshop/codes/Hsin_Lily_Suoming_%E6%A5%BD%E5%B1%B1_1.0.3.zip",
+          "rawUrl": "https://s2a.godraymond.com/workshop/codes/Hsin_Lily_Suoming_%E6%A5%BD%E5%B1%B1_1.0.3.zip",
+          "sha256": "10b673c85d61a9ad5e918b11d496340c7cb1922d4f9c06fde8491731d514310f",
           "name": "Hsin_Lily_Suoming",
-          "description": "心锁莉轮椅轴\n样本：61心 01锁 00莉\n共效：心125 锁130 莉莉260\n位置：一号位莉莉 二号位锁瞑 三号位心\n场景：【矩阵/深塔】\n容错率高，没什么好说的，基础队伍 比较稳定",
+          "description": "心锁莉轮椅轴\n样本：61心 01锁 00莉\n共效：心125 锁130 莉莉260\n位置：一号位莉莉 二号位锁瞑 三号位心\n场景：【矩阵/深塔】\n容错率高，没什么好说的，基础队伍 比较稳定\n\n1.0.3 更新：\n· 莉莉、锁瞑放完 Q 马上接下一招（修 1080p 下莉莉终章后 R 偶尔晚 1 秒）\n\n1.0.2 更新：\n· 兼容原版 OKWW（修原版里心 R1 后不切锁暝）\n· 心插段改回 2A+E，应世心没满就多补一下 A 再 E\n· 循环轴心闪避改成 W+A 斜前闪\n· 莉莉 R 好了直接放，不等图标亮",
           "author": "楽山",
-          "version": "1.0.1",
+          "version": "1.0.3",
           "team": "Hsin, Lily, Suoming",
           "members": [
             "Hsin",
             "Lily",
             "Suoming"
           ],
-          "size": 47558,
-          "sizeFormatted": "46.44 KB",
-          "timestamp": 1795191009,
-          "modifiedAt": "2026-11-20T16:10:09.000Z"
+          "size": 49815,
+          "sizeFormatted": "48.65 KB",
+          "timestamp": 1795765945,
+          "modifiedAt": "2026-11-27T07:52:25.000Z"
         },
         {
           "filename": "Hsin_Lily_Suoming_楽山_1.0.0.zip",
@@ -1681,6 +1754,26 @@
           "sizeFormatted": "60.98 KB",
           "timestamp": 1795109175,
           "modifiedAt": "2026-11-19T17:26:15.000Z"
+        },
+        {
+          "filename": "Hsin_Lily_Suoming_楽山_1.0.1.zip",
+          "downloadUrl": "https://s2a.godraymond.com/workshop/codes/Hsin_Lily_Suoming_%E6%A5%BD%E5%B1%B1_1.0.1.zip",
+          "rawUrl": "https://s2a.godraymond.com/workshop/codes/Hsin_Lily_Suoming_%E6%A5%BD%E5%B1%B1_1.0.1.zip",
+          "sha256": "b8c0156e76d1017060873aeb186fd38c1c7db2a4667b17d691f29e2499b1fffb",
+          "name": "Hsin_Lily_Suoming",
+          "description": "心锁莉轮椅轴\n样本：61心 01锁 00莉\n共效：心125 锁130 莉莉260\n位置：一号位莉莉 二号位锁瞑 三号位心\n场景：【矩阵/深塔】\n容错率高，没什么好说的，基础队伍 比较稳定",
+          "author": "楽山",
+          "version": "1.0.1",
+          "team": "Hsin, Lily, Suoming",
+          "members": [
+            "Hsin",
+            "Lily",
+            "Suoming"
+          ],
+          "size": 47558,
+          "sizeFormatted": "46.44 KB",
+          "timestamp": 1795191009,
+          "modifiedAt": "2026-11-20T16:10:09.000Z"
         },
         {
           "filename": "Hsin_Lily_Suoming_楽山_轮椅_1.0.3.zip",
@@ -1718,7 +1811,7 @@
           "filename": "Hsin_Rover_Suisui_心雷穗标准轴_Alchemisttt_1.0.0.zip",
           "downloadUrl": "https://s2a.godraymond.com/workshop/codes/Hsin_Rover_Suisui_%E5%BF%83%E9%9B%B7%E7%A9%97%E6%A0%87%E5%87%86%E8%BD%B4_Alchemisttt_1.0.0.zip",
           "rawUrl": "https://s2a.godraymond.com/workshop/codes/Hsin_Rover_Suisui_%E5%BF%83%E9%9B%B7%E7%A9%97%E6%A0%87%E5%87%86%E8%BD%B4_Alchemisttt_1.0.0.zip",
-          "sha256": "ffa636a9b5e03f1fa8e8fcc61f9e75b2c78c80804b65b86a633290ce52334daf",
+          "sha256": "8e50194eda49e368a7e637b6619e43f71f922e6595d219c23c54cd85575ea35e",
           "name": "Hsin_Rover_Suisui_心雷穗标准轴",
           "description": "心雷穗 25 秒标准轴（简单合轴 9.2 万 DPS）。来源：B站 猫眼石攻略组《心雷穗25秒标准轴教学》。队伍：1=心月狐 / 2=雷主(漂泊者·导电) / 3=穗穗；开局必须由穗穗首发（代码会自己快速交棒到 3 号位）。【配置·共鸣链/武器】心月狐 01 ／ 雷主 00 ／ 穗穗 2。【共效】心月狐 ≥125% ／ 雷主 ≥135% ／ 穗穗 ≥260%（低于这个值会出现「协奏顶不满 → 下一棒吃不到变奏」）。【启动轴】穗a123Ea → 雷aa → 穗a12[合轴] → 雷a123[合轴] → 穗a12EQR[变奏] → 雷aE(补Q) → 心a12[合轴] → 雷aaERa[变奏] → 心aZQRea12Ea1234ZR → 变奏穗。【循环轴】穗[变]a → 雷aa → 穗a12 → 雷a123 → 穗a12E(a34)QR → 雷[变]aE(补Q) → 心a12 → 雷aERa → 心[变]aZQRea12Ea1234ZR → 变奏穗。【实现要点】合轴（穗↔雷、心→雷）用「数连段 + 提前按数字键 + 窗口内狂按 + 队伍UI确认」实现，不识别画面动作相位；窗口内没切过去就走保守分支（作者说两套耗时几乎一样）。心月狐的【终结重击·临寰宇】用「长按左键直到队伍 HUD 连续消失 3 帧」确认，没确认就补一段普攻再按（最多 2 轮）；【二段大·万阙垂天】只在确认临寰宇出手后才按 R（否则会放出【借相·应世】把心切回应世相）。雷主**先打出强化E(超负荷) 再放大招**。【环境】1920×1080 全屏窗口；已在「残响之塔·第1层」实测跑通启动轴 + 循环轴，循环轴的长时稳定性仍在观察；时间常数已按本机实机录像校准，换机器/帧率可能需要微调。",
           "author": "Alchemisttt",
@@ -1729,10 +1822,10 @@
             "Rover",
             "Suisui"
           ],
-          "size": 84861,
-          "sizeFormatted": "82.87 KB",
-          "timestamp": 1795191009,
-          "modifiedAt": "2026-11-20T16:10:09.000Z"
+          "size": 82114,
+          "sizeFormatted": "80.19 KB",
+          "timestamp": 1795763136,
+          "modifiedAt": "2026-11-27T07:05:36.000Z"
         },
         {
           "filename": "Hsin_Rover_Suisui_楽山_1.1.0.zip",
@@ -2368,6 +2461,39 @@
           "sizeFormatted": "11.46 KB",
           "timestamp": 1792911093,
           "modifiedAt": "2026-10-25T06:51:33.000Z"
+        }
+      ]
+    },
+    {
+      "team": "Carlotta, Shorekeeper, Zhezhi",
+      "slug": "Carlotta_Shorekeeper_Zhezhi",
+      "members": [
+        "Carlotta",
+        "Shorekeeper",
+        "Zhezhi"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://s2a.godraymond.com/workshop/teams/Carlotta_Shorekeeper_Zhezhi.json",
+      "codes": [
+        {
+          "filename": "珂折守_矩阵低充轴_笑嘻Biss_1.0.1.zip",
+          "downloadUrl": "https://s2a.godraymond.com/workshop/codes/%E7%8F%82%E6%8A%98%E5%AE%88_%E7%9F%A9%E9%98%B5%E4%BD%8E%E5%85%85%E8%BD%B4_%E7%AC%91%E5%98%BBBiss_1.0.1.zip",
+          "rawUrl": "https://s2a.godraymond.com/workshop/codes/%E7%8F%82%E6%8A%98%E5%AE%88_%E7%9F%A9%E9%98%B5%E4%BD%8E%E5%85%85%E8%BD%B4_%E7%AC%91%E5%98%BBBiss_1.0.1.zip",
+          "sha256": "8254047de41b493bb7a1e40ed9e51928568a3c6bdf2f98d5ca160145a70eb91a",
+          "name": "珂折守 矩阵低充轴",
+          "description": "【说明】\n1. 珂折守（珂莱塔 / 折枝 / 守岸人）矩阵低充无缝轴，一号位折枝开局；首轮与循环按交场链执行，唯一 f→s 边是珂 f3 → 折 s1。\n2. 折枝测试使用脱手声骸（赫卡忒或梦魇冰蚊子），暗鸟未测试（大概率不适配）。\n3. 低充能需求：珂 107%+、折 127%+；0+1 队伍，编队 1 折 / 2 守 / 3 珂。\n4. 适用深塔与矩阵。\n5. 调参入口：3a 后窗口不够（I42）加到 0.55；3 鹤 2.7 窗口少段回 3.0（I43）。",
+          "author": "笑嘻Biss",
+          "version": "1.0.1",
+          "team": "Carlotta, Shorekeeper, Zhezhi",
+          "members": [
+            "Carlotta",
+            "Shorekeeper",
+            "Zhezhi"
+          ],
+          "size": 33061,
+          "sizeFormatted": "32.29 KB",
+          "timestamp": 1795765950,
+          "modifiedAt": "2026-11-27T07:52:30.000Z"
         }
       ]
     },
